@@ -10,11 +10,11 @@
 ## Arquitetura do Sistema
 1. [Arquitetura Controller, Service, Repository no Spring Boot](https://github.com/RavinProject/ProjetoRavin/wiki/Arquitetura#arquitetura-controller-service-repository-no-spring-boot)
 
+## Requisitos do Sistema
+1. [Requisitos do Sistema](https://github.com/RavinProject/ProjetoRavin/wiki/Requisitos-do-Sistema)
+
 ## Regras de Negócio
 1. [Regras de Negócio](https://github.com/RavinProject/ProjetoRavin/wiki/Regras-de-Negocio)
-
-## Especificações
-1. [Especificações](https://github.com/RavinProject/ProjetoRavin/wiki/Especificacoes)
 
 ## Casos de Uso
 1. [Casos de Uso Obrigatórios](https://github.com/RavinProject/ProjetoRavin/wiki/Casos-de-Uso#obrigatorios)
