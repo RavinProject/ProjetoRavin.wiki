@@ -1,5 +1,5 @@
-1. [O que é este Projeto?](#projeto)
-2. [E sobre o que é esta Wiki?](#wiki)
+1. [O que é este Projeto?](#o-que-é-este-projeto)
+2. [E sobre o que é esta Wiki?](#o-que-é-esta-wiki)
 
 # O que é este Projeto?(#projeto)
 
