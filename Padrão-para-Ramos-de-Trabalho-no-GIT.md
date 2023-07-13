@@ -1,7 +1,7 @@
 ### Clonar o repositório do Projeto Ravin
 
 ```
-git clone https://github.com/regis-amaral/ProjetoRavin.git
+git clone https://github.com/RavinProject/ProjetoRavin.git
 ```
 
 ### Criar novo ramo de trabalho a partir da master (main)
