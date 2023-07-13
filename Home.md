@@ -1,21 +1,10 @@
-# Índice da Wiki do Projeto
+1. [O que é este Projeto?](#projeto)
+2. [E sobre o que é esta Wiki?](#wiki)
 
-## Git e Padrões de Commit
-1. [Padrão para Commit](https://github.com/RavinProject/ProjetoRavin/wiki/Padr%C3%A3o-para-Commit)
-2. [Padrão para Ramos de Trabalho no Git](https://github.com/RavinProject/ProjetoRavin/wiki/Padr%C3%A3o-para-Ramos-de-Trabalho-no-GIT#clonar-o-reposit%C3%B3rio-do-projeto-ravin)
+# O que é este Projeto?(#projeto)
 
-## Design do Sistema
-1. [Diagrama de Classe](https://github.com/RavinProject/ProjetoRavin/wiki/Design#diagrama-de-classe)
+Um trio de desenvolvedores participantes do programa [+Devs2Blu](https://www.devs2blu.com.br/) começou a desenvolver este projeto, inicialmente como um desafio de fazer um sistema de gerenciamento de um restaurante fictício. Aproveitamos para tentar expandir para além dos requisitos mínimos, e no momento, ainda não chegamos na versão 1.0.
 
-## Arquitetura do Sistema
-1. [Arquitetura Controller, Service, Repository no Spring Boot](https://github.com/RavinProject/ProjetoRavin/wiki/Arquitetura#arquitetura-controller-service-repository-no-spring-boot)
+# O que é esta Wiki?(#wiki)
 
-## Requisitos do Sistema
-1. [Requisitos do Sistema](https://github.com/RavinProject/ProjetoRavin/wiki/Requisitos-do-Sistema)
-
-## Regras de Negócio
-1. [Regras de Negócio](https://github.com/RavinProject/ProjetoRavin/wiki/Regras-de-Negocio)
-
-## Casos de Uso
-1. [Casos de Uso Obrigatórios](https://github.com/RavinProject/ProjetoRavin/wiki/Casos-de-Uso#obrigatorios)
-2. [Casos de Uso Opcionais](https://github.com/RavinProject/ProjetoRavin/wiki/Casos-de-Uso#opcionais)
+Aqui guardamos nossas anotações, documentação relevante e acúmulo de conhecimento relevante para nosso projeto. Você pode navegar por nossos manuais, guias de boas práticas e algumas deliberações que vem guiando nosso projeto até o momento.
