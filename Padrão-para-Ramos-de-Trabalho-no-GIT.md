@@ -6,7 +6,7 @@ git clone https://github.com/regis-amaral/ProjetoRavin.git
 
 ### Criar novo ramo de trabalho a partir da master (main)
 
-A partir da página do projeto Ravin: [https://github.com/users/regis-amaral/projects/5](https://github.com/users/regis-amaral/projects/5)
+A partir da página do projeto Ravin: [https://github.com/orgs/RavinProject/projects/2](https://github.com/orgs/RavinProject/projects/2)
 
 Gere uma nova issue a partir da UC que será desenvolvida, verifique o número da issue que foi gerada.
 
