@@ -2,7 +2,7 @@
 
 ## [Documentação oficial](https://docs.oracle.com/javase/8/docs/api/java/util/Optional.html)
 
-## Jutificativa
+## Justificativa
 
 O container Optional do Java é uma alternativa mais segura para representar um valor que pode ou não estar presente. Ele foi introduzido na versão 8 do Java para resolver problemas com referências nulas, que podem causar `NullPointerExceptions`.
 
