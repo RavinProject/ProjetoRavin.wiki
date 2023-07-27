@@ -13,7 +13,7 @@
     <li><a href="#RN12">Restrição de idade para funcionários</a></li>
 </ol>
 
-<h2 id="RN01">RN01 - Desconto de aniversariante</h2>
+<h2 id="RN01"><a id="RN01" style="visibility: hidden;"></a>RN01 - Desconto de aniversariante</h2>
 Sempre que uma comanda for fechada e a comanda for pertencente a um cliente que faz aniversário naquele mês deve-se aplicar um desconto de 10%.
 
 <h2 id="RN02">RN02 - Verificação de itens pagos</h2>
