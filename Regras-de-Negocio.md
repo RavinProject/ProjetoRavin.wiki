@@ -13,38 +13,38 @@
     <li><a href="#RN12">Restrição de idade para funcionários</a></li>
 </ol>
 
-<h2 id="#RN01">RN01 - Desconto de aniversariante</h2>
+<h2 id="RN01">RN01 - Desconto de aniversariante</h2>
 Sempre que uma comanda for fechada e a comanda for pertencente a um cliente que faz aniversário naquele mês deve-se aplicar um desconto de 10%.
 
-<h2 id="#RN02">RN02 - Verificação de itens pagos</h2>
+<h2 id="RN02">RN02 - Verificação de itens pagos</h2>
 Uma comanda não pode ser fechada se ela contiver itens em para serem pagos.
 
-<h2 id="#RN03">RN03 - Verificação de comanda em mesa</h2>
+<h2 id="RN03">RN03 - Verificação de comanda em mesa</h2>
 Antes de reservar uma mesa deve-se verificar se não existe nenhuma comanda vinculada a ela.
 
-<h2 id="#RN04">RN04 - Verificação de comanda em mesa livre</h2>
+<h2 id="RN04">RN04 - Verificação de comanda em mesa livre</h2>
 Antes de mudar o status de uma mesa de ocupada para livre é preciso verificar se não existe nenhuma comanda em aberta naquela mesa.
 
-<h2 id="#RN05">RN05 - Recálculo automático do valor da comanda</h2>
+<h2 id="RN05">RN05 - Recálculo automático do valor da comanda</h2>
 Sempre que um novo produto for adicionado a uma comanda o valor da comanda já deve ser automaticamente recalculado.
 
-<h2 id="#RN06">RN06 - Verificação de status do cliente</h2>
+<h2 id="RN06">RN06 - Verificação de status do cliente</h2>
 Um cliente só pode ser atrelado a uma mesa caso o status do cliente dele não esteja inativo.
 
-<h2 id="#RN07">RN07 - Listagem de clientes na mesa pelo garçom</h2>
+<h2 id="RN07">RN07 - Listagem de clientes na mesa pelo garçom</h2>
 O garçom poderá listar os clientes existentes numa mesa.
 
-<h2 id="#RN08">RN08 - Verificação de comandas pela gerência</h2>
+<h2 id="RN08">RN08 - Verificação de comandas pela gerência</h2>
 O gerente poderá verificar as comandas de uma mesa a partir de um status (EM ABERTO/FECHADA/PAGA).
 
-<h2 id="#RN09">RN09 - Inativação de funcionário excluído</h2>
+<h2 id="RN09">RN09 - Inativação de funcionário excluído</h2>
 Quando o funcionário for excluído, ele deverá internamente ser marcado como inativo.
 
-<h2 id="#RN10">RN10 - Verificação de cadastro para pedido</h2>
+<h2 id="RN10">RN10 - Verificação de cadastro para pedido</h2>
 Para permitir fazer um pedido, o cliente deve estar cadastrado.
 
-<h2 id="#RN11">RN11 - Verificação de capacidade de mesa</h2>
+<h2 id="RN11">RN11 - Verificação de capacidade de mesa</h2>
 Ao adicionar uma pessoa a uma mesa, deve-se verificar a quantidade máxima de pessoas.
 
-<h2 id="#RN12">RN12 - Restrição de idade para funcionários</h2>
+<h2 id="RN12">RN12 - Restrição de idade para funcionários</h2>
 Não pode adicionar funcionários menores de idade.
